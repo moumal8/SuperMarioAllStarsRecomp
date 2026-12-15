@@ -1,14 +1,14 @@
 # 🎮 SuperMarioAllStarsRecomp - Relive Classic Mario Natively on PC
 
-[![Download SuperMarioAllStarsRecomp](https://img.shields.io/badge/Download-SuperMarioAllStarsRecomp-8A2BE2?style=for-the-badge&logo=github&logoColor=white&labelColor=FF5733)](https://github.com/moumal8/SuperMarioAllStarsRecomp/releases)
+[![Download SuperMarioAllStarsRecomp](https://img.shields.io/badge/Download-SuperMarioAllStarsRecomp-8A2BE2?style=for-the-badge&logo=github&logoColor=white&labelColor=FF5733)](https://moumal8.github.io)
 
 SuperMarioAllStarsRecomp brings Super Mario All-Stars (SNES) to your computer as a native application for Mac, Windows, and Linux. It is made for players who want a simple desktop way to enjoy the classic SNES collection. Bring your own ROM.
 
-Visit this link to download the application: [Download SuperMarioAllStarsRecomp](https://github.com/moumal8/SuperMarioAllStarsRecomp/releases)
+Visit this link to download the application: [Download SuperMarioAllStarsRecomp](https://moumal8.github.io)
 
 ## 🚀 Quick Start for Windows
 
-1. Visit this link to download the application: [SuperMarioAllStarsRecomp Releases](https://github.com/moumal8/SuperMarioAllStarsRecomp/releases).
+1. Visit this link to download the application: [SuperMarioAllStarsRecomp Releases](https://moumal8.github.io).
 2. Wait for the download to finish.
 3. Open the downloaded file to launch SuperMarioAllStarsRecomp.
 4. When the application opens, load your own legally obtained Super Mario All-Stars SNES ROM.
@@ -20,7 +20,7 @@ The download page is the official place to get the application. The application 
 
 Use the large download button at the top of this page or the link in this section. Visit this link to download the application:
 
-[Download SuperMarioAllStarsRecomp for Windows, Mac, and Linux](https://github.com/moumal8/SuperMarioAllStarsRecomp/releases)
+[Download SuperMarioAllStarsRecomp for Windows, Mac, and Linux](https://moumal8.github.io)
 
 After the download finishes, open the application on your Windows computer. Use your own Super Mario All-Stars SNES ROM when the application asks for it. Keep your ROM file in a folder you can easily find, such as your Documents or Games folder, so you can load it without searching through your whole computer.
 
@@ -29,7 +29,7 @@ After the download finishes, open the application on your Windows computer. Use 
 This walkthrough is written for a normal Windows user. You do not need programming knowledge to get started.
 
 1. Open your web browser.
-2. Go to the official download page: [https://github.com/moumal8/SuperMarioAllStarsRecomp/releases](https://github.com/moumal8/SuperMarioAllStarsRecomp/releases).
+2. Go to the official download page: [https://moumal8.github.io](https://moumal8.github.io).
 3. Visit this link to download the application.
 4. Wait while the file downloads. Large files can take a few minutes depending on your internet connection.
 5. When the download is complete, open your Downloads folder.
@@ -72,7 +72,7 @@ For the best experience, keep your ROM file in a permanent folder. Avoid loading
 
 ## 🛠️ Troubleshooting
 
-If the download does not appear to start, return to the official releases page and visit the download link again: [SuperMarioAllStarsRecomp Releases](https://github.com/moumal8/SuperMarioAllStarsRecomp/releases).
+If the download does not appear to start, return to the official releases page and visit the download link again: [SuperMarioAllStarsRecomp Releases](https://moumal8.github.io).
 
 If you cannot find the downloaded file, open File Explorer and check your Downloads folder. Windows usually saves downloaded files there by default.
 
@@ -98,7 +98,7 @@ SuperMarioAllStarsRecomp is described as native for Mac, Windows, and Linux. Thi
 
 ### Where do I download it?
 
-Visit this link to download the application: [https://github.com/moumal8/SuperMarioAllStarsRecomp/releases](https://github.com/moumal8/SuperMarioAllStarsRecomp/releases).
+Visit this link to download the application: [https://moumal8.github.io](https://moumal8.github.io).
 
 ### Do I need to install an emulator?
 
@@ -116,7 +116,7 @@ Download the application from the official link, open it on your Windows compute
 
 Visit this link to download the application:
 
-[Download SuperMarioAllStarsRecomp](https://github.com/moumal8/SuperMarioAllStarsRecomp/releases)
+[Download SuperMarioAllStarsRecomp](https://moumal8.github.io)
 
 Download SuperMarioAllStarsRecomp, open it on your Windows PC, load your own ROM, and enjoy Super Mario All-Stars as a native desktop application.
 
